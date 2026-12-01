@@ -2,7 +2,7 @@
 
 Lista de repositórios da organização GitHub `ifesserra-lab`, gerada automaticamente uma vez por semana.
 
-Última atualização: 2026-11-23 23:06 UTC
+Última atualização: 2026-12-01 00:41 UTC
 
 Total de repositórios: 22
 
@@ -18,7 +18,7 @@ Total de repositórios: 22
 | [gedoc-ifes-busca](https://github.com/ifesserra-lab/gedoc-ifes-busca) | Sem descrição informada. | Rust | Publico | 2026-07-16 |
 | [hermes](https://github.com/ifesserra-lab/hermes) | Agente Hermes — integração de Pesquisa, Ensino e Editais para suporte institucional do IFES | - | Publico | 2026-06-08 |
 | [homologacao-ponto](https://github.com/ifesserra-lab/homologacao-ponto) | CLI para extração automatizada do Espelho de Ponto do SIGRH (IFES) | Vue | Publico | 2026-05-30 |
-| [horizon_dashboard](https://github.com/ifesserra-lab/horizon_dashboard) | Premium Dashboard for Research Group Academic Visualization and Monitoring - Horizon Project. | Astro | Publico | 2026-10-22 |
+| [horizon](https://github.com/ifesserra-lab/horizon) | Premium Dashboard for Research Group Academic Visualization and Monitoring - Horizon Project. | Astro | Publico | 2026-11-26 |
 | [horizon_etl](https://github.com/ifesserra-lab/horizon_etl) | ETL Pipeline for extracting, validating, and loading data from multiple sources (Web, API) into Supabase using Prefect and Hexagonal Architecture. | Python | Publico | 2026-11-07 |
 | [ifesserra-lab.github.io](https://github.com/ifesserra-lab/ifesserra-lab.github.io) | Site institucional do IFES Serra Lab — lista os projetos e o painel de extensão | HTML | Publico | 2026-08-24 |
 | [indicadores_ifes](https://github.com/ifesserra-lab/indicadores_ifes) | Sem descrição informada. | Python | Publico | 2026-10-21 |
