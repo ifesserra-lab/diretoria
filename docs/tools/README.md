@@ -2,7 +2,7 @@
 
 Lista de repositórios da organização GitHub `ifesserra-lab`, gerada automaticamente uma vez por semana.
 
-Última atualização: 2026-12-08 00:59 UTC
+Última atualização: 2026-12-15 09:11 UTC
 
 Total de repositórios: 22
 
@@ -13,6 +13,7 @@ Total de repositórios: 22
 | [diretoria](https://github.com/ifesserra-lab/diretoria) | Portal de governança e documentação operacional da DPPGE do IFES Campus Serra. | Astro | Publico | 2026-11-11 |
 | [egp](https://github.com/ifesserra-lab/egp) | Site do Escritório de Projetos de Serra. | Shell | Publico | 2026-09-23 |
 | [egressos](https://github.com/ifesserra-lab/egressos) | Impacto de ensino, pesquisa e extensao na carreira de egressos (visao executiva anonimizada) | HTML | Publico | 2026-10-21 |
+| [extensoes](https://github.com/ifesserra-lab/extensoes) | ETL das ações públicas do SRC/Ifes (Playwright + httpx). Campus e saída parametrizáveis. | Python | Publico | 2026-12-10 |
 | [factor](https://github.com/ifesserra-lab/factor) | Portal de projetos FACTO — dashboard estático (GitHub Pages) | HTML | Publico | 2026-11-09 |
 | [factor_lib](https://github.com/ifesserra-lab/factor_lib) | Python library using Playwright to scrape project data from Facto transparency portal | HTML | Publico | 2026-08-24 |
 | [gedoc-ifes-busca](https://github.com/ifesserra-lab/gedoc-ifes-busca) | Sem descrição informada. | Rust | Publico | 2026-07-16 |
@@ -24,12 +25,11 @@ Total de repositórios: 22
 | [indicadores_ifes](https://github.com/ifesserra-lab/indicadores_ifes) | Sem descrição informada. | Python | Publico | 2026-10-21 |
 | [portal_edital](https://github.com/ifesserra-lab/portal_edital) | Portal de Editais - Astro + Tailwind v4 + BDD | HTML | Publico | 2026-04-03 |
 | [research_domain_lib](https://github.com/ifesserra-lab/research_domain_lib) | Biblioteca Python para modelagem e análise de domínios de pesquisa. | Python | Publico | 2026-03-29 |
-| [research_hub](https://github.com/ifesserra-lab/research_hub) | Aplicacao desktop para corrigir os dados do horozon | HTML | Publico | 2026-10-28 |
+| [research_hub](https://github.com/ifesserra-lab/research_hub) | Aplicacao desktop para corrigir os dados do horozon | HTML | Publico | 2026-12-09 |
 | [retrieve_edital](https://github.com/ifesserra-lab/retrieve_edital) | Agente especializado em fazer o download de editais usando Python e Playwright. | Python | Publico | 2026-11-09 |
 | [sbf](https://github.com/ifesserra-lab/sbf) | pagina do simposio regional de fisica hospedado no campus serra. | Astro | Publico | 2026-09-09 |
 | [scriptLattes](https://github.com/ifesserra-lab/scriptLattes) | Lib que permite extrair dados do lattes e salvar em json | Python | Publico | 2026-01-31 |
 | [sigpesq_agent](https://github.com/ifesserra-lab/sigpesq_agent) | Automated agent for downloading reports from the Sigpesq portal. | Python | Publico | 2026-10-21 |
-| [src](https://github.com/ifesserra-lab/src) | ETL das ações públicas do SRC/Ifes (Playwright + httpx). Campus e saída parametrizáveis. | Python | Publico | 2026-11-08 |
 
 ## Manutenção
 
